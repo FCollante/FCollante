@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Kairos: Graba tus partidas de LoL y te muestra en qué fallaste, minuto a minuto.">
+<defs>
+  <filter id="blurc1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+  <clipPath id="marcoc1"><rect width="480" height="220" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#marcoc1)">
+  <rect width="480" height="220" fill="#0b1020"/>
+  <g filter="url(#blurc1)" opacity=".9"><circle r="120" fill="#7c3aed"><animate attributeName="cx" values="72;202;72" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="44;176;44" dur="12s" repeatCount="indefinite"/></circle><circle r="100" fill="#f43f5e"><animate attributeName="cx" values="408;269;408" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="176;44;176" dur="10s" repeatCount="indefinite"/></circle><circle r="80" fill="#0b1020"><animate attributeName="cx" values="250;374;250" dur="8s" repeatCount="indefinite"/><animate attributeName="cy" values="209;77;209" dur="8s" repeatCount="indefinite"/></circle></g>
+  <rect x="16" y="16" width="448" height="188" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".25"/>
+  <text x="40" y="72" style="font:800 26px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Kairos</text>
+  <text x="40" y="108" style="font:500 15px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e0e7ff">Graba tus partidas de LoL y te muestra</text><text x="40" y="130" style="font:500 15px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e0e7ff">en qué fallaste, minuto a minuto.</text>
+  <rect x="40" y="158" width="66" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="73" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Tauri</text><rect x="118" y="158" width="59" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="148" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Rust</text><rect x="189" y="158" width="66" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="222" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">React</text>
+</g>
+</svg>

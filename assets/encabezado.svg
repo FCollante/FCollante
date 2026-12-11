@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Fabrizzio Collante, full stack developer en Convivencia Inteligente">
+<defs>
+  <filter id="blure" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <clipPath id="marcoe"><rect width="1000" height="320" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#marcoe)">
+  <rect width="1000" height="320" fill="#0b1020"/>
+  <g filter="url(#blure)" opacity=".9"><circle r="170" fill="#7c3aed"><animate attributeName="cx" values="150;420;150" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="64;256;64" dur="14s" repeatCount="indefinite"/></circle><circle r="150" fill="#06b6d4"><animate attributeName="cx" values="850;560;850" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="256;64;256" dur="12s" repeatCount="indefinite"/></circle><circle r="130" fill="#f43f5e"><animate attributeName="cx" values="520;780;520" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="304;112;304" dur="10s" repeatCount="indefinite"/></circle></g>
+  <rect x="60" y="48" width="880" height="224" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".25"/>
+  <text x="100" y="128" style="font:800 58px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Fabrizzio Collante</text>
+  <text x="102" y="168" style="font:500 20px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e0e7ff">Full stack developer en Convivencia Inteligente · Chile</text>
+  <rect x="100" y="200" width="153" height="34" rx="17.0" fill="#ffffff" fill-opacity=".14"/><text x="176" y="222" text-anchor="middle" style="font:600 13px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Libro de Clases</text><rect x="265" y="200" width="121" height="34" rx="17.0" fill="#ffffff" fill-opacity=".14"/><text x="325" y="222" text-anchor="middle" style="font:600 13px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">IA aplicada</text><rect x="398" y="200" width="145" height="34" rx="17.0" fill="#ffffff" fill-opacity=".14"/><text x="470" y="222" text-anchor="middle" style="font:600 13px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Pagos en línea</text><rect x="554" y="200" width="137" height="34" rx="17.0" fill="#ffffff" fill-opacity=".14"/><text x="623" y="222" text-anchor="middle" style="font:600 13px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Cloud · CI/CD</text>
+</g>
+</svg>

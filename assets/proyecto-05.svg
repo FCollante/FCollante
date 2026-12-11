@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Molino: Sitio nuevo para un molino: rápido, liviano y pensado para el celular.">
+<defs>
+  <filter id="blurc5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+  <clipPath id="marcoc5"><rect width="480" height="220" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#marcoc5)">
+  <rect width="480" height="220" fill="#0b1020"/>
+  <g filter="url(#blurc5)" opacity=".9"><circle r="120" fill="#f59e0b"><animate attributeName="cx" values="72;202;72" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="44;176;44" dur="12s" repeatCount="indefinite"/></circle><circle r="100" fill="#22c55e"><animate attributeName="cx" values="408;269;408" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="176;44;176" dur="10s" repeatCount="indefinite"/></circle><circle r="80" fill="#0b1020"><animate attributeName="cx" values="250;374;250" dur="8s" repeatCount="indefinite"/><animate attributeName="cy" values="209;77;209" dur="8s" repeatCount="indefinite"/></circle></g>
+  <rect x="16" y="16" width="448" height="188" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".25"/>
+  <text x="40" y="72" style="font:800 26px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Molino</text>
+  <text x="40" y="108" style="font:500 15px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e0e7ff">Sitio nuevo para un molino: rápido,</text><text x="40" y="130" style="font:500 15px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e0e7ff">liviano y pensado para el celular.</text>
+  <rect x="40" y="158" width="59" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="70" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">HTML</text><rect x="111" y="158" width="52" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="138" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">CSS</text><rect x="176" y="158" width="100" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="226" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">JavaScript</text>
+</g>
+</svg>

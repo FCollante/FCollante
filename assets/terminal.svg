@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-label="Sobre mí: full stack developer en Convivencia Inteligente; construyo el Libro de Clases Digital; por mi cuenta hago software a medida.">
+<style>
+  .m { font: 500 17px 'SFMono-Regular',Menlo,Consolas,monospace; fill:#c9d1d9; }
+  .p { fill:#7ee787; } .c { fill:#79c0ff; } .d { fill:#8b949e; } .y { fill:#f2cc60; } .r { fill:#ff7b72; } .v { fill:#d2a8ff; }
+  .l { opacity:0; animation: ve .01s linear forwards; }
+  @keyframes ve { to { opacity:1; } }
+  .cur { animation: parpadea 1s steps(1) infinite; }
+  @keyframes parpadea { 50% { opacity:0; } }
+</style>
+<rect width="1000" height="400" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path d="M0 36 V14 A14 14 0 0 1 14 0 H986 A14 14 0 0 1 1000 14 V36 Z" fill="#161b22"/>
+<circle cx="24" cy="18" r="6" fill="#ff5f57"/><circle cx="44" cy="18" r="6" fill="#febc2e"/><circle cx="64" cy="18" r="6" fill="#28c840"/>
+<text x="500" y="23" text-anchor="middle" class="m d" style="font-size:13px">fabrizzio — zsh</text>
+
+<text x="32" y="74"  class="m l" style="animation-delay:.3s"><tspan class="p">➜</tspan> <tspan class="c">~</tspan> cat sobre-mi.txt</text>
+<text x="32" y="104" class="m l" style="animation-delay:.8s">Trabajo en <tspan class="y">Convivencia Inteligente</tspan>, una plataforma SaaS para colegios en Chile.</text>
+<text x="32" y="130" class="m l" style="animation-delay:1.1s">Construyo el <tspan class="y">Libro de Clases Digital</tspan> de punta a punta: notas, asistencia,</text>
+<text x="32" y="156" class="m l" style="animation-delay:1.4s">matrícula, pagos en línea, reportes y el pipeline que lo deja en producción.</text>
+
+<text x="32" y="204" class="m l" style="animation-delay:2s"><tspan class="p">➜</tspan> <tspan class="c">~</tspan> ls proyectos/</text>
+<text x="32" y="234" class="m l" style="animation-delay:2.4s"><tspan class="v">kairos/</tspan>   <tspan class="v">oficina-contable/</tspan>   <tspan class="v">agenda-barberia/</tspan>   <tspan class="v">gimnasio/</tspan></text>
+<text x="32" y="260" class="m l" style="animation-delay:2.6s"><tspan class="v">molino/</tspan>   <tspan class="v">casa-3d/</tspan>            <tspan class="v">editor-de-clips/</tspan>   <tspan class="v">flujo-ia/</tspan></text>
+
+<text x="32" y="308" class="m l" style="animation-delay:3.2s"><tspan class="p">➜</tspan> <tspan class="c">~</tspan> cat stack.txt</text>
+<text x="32" y="338" class="m l" style="animation-delay:3.6s"><tspan class="r">react</tspan> · <tspan class="r">typescript</tspan> · <tspan class="c">python</tspan> · <tspan class="c">fastapi</tspan> · <tspan class="c">rust</tspan> · <tspan class="y">gcp</tspan> · <tspan class="y">firestore</tspan> · <tspan class="p">vertex ai</tspan></text>
+<text x="32" y="376" class="m l" style="animation-delay:4.2s"><tspan class="p">➜</tspan> <tspan class="c">~</tspan> <tspan class="cur">▋</tspan></text>
+</svg>

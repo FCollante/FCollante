@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Editor de clips: Arma edits solo: cada jugada al ritmo de la música, con cámara lenta por IA.">
+<defs>
+  <filter id="blurc7" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+  <clipPath id="marcoc7"><rect width="480" height="220" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#marcoc7)">
+  <rect width="480" height="220" fill="#0b1020"/>
+  <g filter="url(#blurc7)" opacity=".9"><circle r="120" fill="#f43f5e"><animate attributeName="cx" values="72;202;72" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="44;176;44" dur="12s" repeatCount="indefinite"/></circle><circle r="100" fill="#7c3aed"><animate attributeName="cx" values="408;269;408" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="176;44;176" dur="10s" repeatCount="indefinite"/></circle><circle r="80" fill="#0b1020"><animate attributeName="cx" values="250;374;250" dur="8s" repeatCount="indefinite"/><animate attributeName="cy" values="209;77;209" dur="8s" repeatCount="indefinite"/></circle></g>
+  <rect x="16" y="16" width="448" height="188" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".25"/>
+  <text x="40" y="72" style="font:800 26px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Editor de clips</text>
+  <text x="40" y="108" style="font:500 15px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e0e7ff">Arma edits solo: cada jugada al ritmo</text><text x="40" y="130" style="font:500 15px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e0e7ff">de la música, con cámara lenta por IA.</text>
+  <rect x="40" y="158" width="73" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="76" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">Python</text><rect x="125" y="158" width="73" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="161" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">FFmpeg</text><rect x="210" y="158" width="46" height="26" rx="13.0" fill="#ffffff" fill-opacity=".14"/><text x="233" y="175" text-anchor="middle" style="font:600 11px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">IA</text>
+</g>
+</svg>

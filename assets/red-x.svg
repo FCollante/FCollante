@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="50" viewBox="0 0 89 50" role="img" aria-label="X">
+<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#e5e7eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect x="1" y="1" width="87" height="48" rx="24" fill="#0b1020" stroke="url(#b)" stroke-width="2"/>
+<rect x="1" y="1" width="87" height="48" rx="24" fill="url(#b)" fill-opacity=".14"/>
+<path d="M22 15 L40 35 M40 15 L22 35" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="54" y="31" style="font:700 15px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#fff">X</text>
+</svg>
